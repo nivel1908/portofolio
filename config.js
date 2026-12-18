@@ -12,5 +12,5 @@ window.PORTO = {
   github: "nivel1908",
 
   // Link proyek Local Cafe. Ganti ke link GitHub Pages / Vercel kalau sudah online.
-  linkLocalCafe: "https://github.com/nivel1908/local-cafe-batam"
+  linkLocalCafe: "https://nivel1908.github.io/local-cafe-batam/"
 };
