@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jasa pembuatan website untuk UMKM</title>
+  <meta name="description" content="Jasa desain dan pembuatan website untuk kafe, toko, dan usaha lokal. Tampil rapi di HP dan laptop, pelanggan langsung bisa chat WhatsApp.">
+  <meta name="theme-color" content="#2342d6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#karya">Lewati ke karya</a>
+
+  <header class="nav">
+    <a class="nav__name" href="#top" data-fill="nama">Nama Kamu</a>
+    <nav aria-label="Navigasi utama">
+      <a href="#karya">Karya</a>
+      <a href="#harga">Harga</a>
+      <a href="#alur">Cara kerja</a>
+      <a href="#tanya">Tanya jawab</a>
+    </nav>
+    <a class="btn btn--small" data-wa href="#">Konsultasi gratis</a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__text">
+      <p class="hero__who"><span data-fill="peran">Desainer &amp; pembuat website</span><span data-fill-kota></span></p>
+      <h1>Website yang bikin pelanggan langsung chat, bukan cuma lewat.</h1>
+      <p class="hero__sub">Aku mendesain dan membangun website untuk kafe, toko, dan usaha lokal. Rapi di HP, cepat dibuka, dan setiap halaman mengarah ke satu tujuan: pelanggan menghubungimu.</p>
+      <div class="hero__cta">
+        <a class="btn" data-wa href="#">Ceritakan usahamu lewat WhatsApp</a>
+        <a class="btn btn--line" href="#karya">Lihat karya</a>
+      </div>
+    </div>
+
+    <!-- Sebelum / sesudah -->
+    <figure class="compare" aria-label="Perbandingan website biasa dan website hasil desain">
+      <div class="compare__frame">
+        <!-- SESUDAH (lapisan bawah) -->
+        <div class="mock mock--after" aria-hidden="true">
+          <div class="mock__bar"><i></i><i></i><i></i></div>
+          <div class="ma">
+            <p class="ma__brand">Local Cafe <b>Batam</b></p>
+            <p class="ma__title">Ngopi, makan kenyang, lalu main board game sampai malam.</p>
+            <p class="ma__btn">Reservasi lewat WhatsApp</p>
+            <div class="ma__tiles"><span></span><span></span><span></span><span></span></div>
+            <span class="ma__die"></span>
+          </div>
+        </div>
+        <!-- SEBELUM (lapisan atas, dipotong) -->
+        <div class="mock mock--before" aria-hidden="true">
+          <div class="mock__bar"><i></i><i></i><i></i></div>
+          <div class="mb">
+            <p class="mb__title">Selamat Datang di Website Kami</p>
+            <div class="mb__img">gambar</div>
+            <p class="mb__line"></p><p class="mb__line"></p><p class="mb__line mb__line--short"></p>
+            <p class="mb__link">Klik disini untuk info lebih lanjut</p>
+          </div>
+        </div>
+        <div class="compare__handle" aria-hidden="true"><span></span></div>
+        <span class="compare__tag compare__tag--l">Sebelum</span>
+        <span class="compare__tag compare__tag--r">Sesudah</span>
+      </div>
+      <label class="compare__label">
+        <span class="sr">Geser untuk membandingkan</span>
+        <input class="compare__range" type="range" min="0" max="100" value="55">
+      </label>
+      <figcaption>Geser untuk melihat bedanya.</figcaption>
+    </figure>
+  </section>
+
+  <!-- KARYA -->
+  <section class="block" id="karya">
+    <div class="block__head">
+      <h2>Karya</h2>
+      <p>Setiap proyek dimulai dari pertanyaan yang sama: apa yang paling ingin dilakukan pengunjung saat membuka website ini?</p>
+    </div>
+
+    <article class="work">
+      <div class="work__shot" aria-hidden="true">
+        <div class="ma ma--big">
+          <p class="ma__brand">Local Cafe <b>Batam</b></p>
+          <p class="ma__title">Ngopi, makan kenyang, lalu main board game sampai malam.</p>
+          <p class="ma__btn">Reservasi lewat WhatsApp</p>
+          <div class="ma__tiles"><span></span><span></span><span></span><span></span><span></span></div>
+          <span class="ma__die"></span>
+        </div>
+      </div>
+      <div class="work__body">
+        <p class="work__kind">Konsep desain untuk kafe board game</p>
+        <h3>Local Cafe Batam</h3>
+        <p>Ulasan Google kafe ini paling sering memuji rak board game-nya. Jadi seluruh halaman dibuat seperti papan permainan: navigasinya berupa petak jalur, dan dadu menggelinding saat halaman dibuka.</p>
+        <ul class="work__facts">
+          <li>Tombol reservasi WhatsApp di setiap layar</li>
+          <li>Menu, ulasan, dan peta dalam satu halaman</li>
+          <li>Dicek di layar HP 375px dan laptop</li>
+        </ul>
+        <a class="link" data-fill-href="linkLocalCafe" href="#" target="_blank" rel="noopener">Lihat proyeknya</a>
+        <p class="work__note">Konsep yang aku buat sendiri, bukan pesanan dari Local Cafe.</p>
+      </div>
+    </article>
+
+    <a class="slot" data-wa href="#">
+      <span class="slot__plus" aria-hidden="true">+</span>
+      <span><strong>Usahamu bisa jadi proyek berikutnya.</strong> Kirim nama usaha dan link Instagram atau Google Maps-nya, aku buatkan arah desain awal gratis.</span>
+    </a>
+  </section>
+
+  <!-- HARGA -->
+  <section class="block block--blue" id="harga">
+    <div class="block__head">
+      <h2>Paket &amp; harga</h2>
+      <p>Harga final tergantung jumlah halaman dan fitur. Semua paket sudah termasuk tampilan HP, tombol WhatsApp, dan 2 kali revisi.</p>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <h3>Landing page</h3>
+        <p class="plan__price"><small>mulai</small> Rp 1,5 jt</p>
+        <p class="plan__for">Untuk kafe, jasa, atau promo satu produk.</p>
+        <ul>
+          <li>1 halaman panjang</li>
+          <li>Menu atau daftar layanan</li>
+          <li>Peta lokasi dan ulasan</li>
+          <li>Selesai sekitar 7 hari</li>
+        </ul>
+      </article>
+      <article class="plan plan--pick">
+        <p class="plan__badge">Paling sering dipilih</p>
+        <h3>Company profile</h3>
+        <p class="plan__price"><small>mulai</small> Rp 3,5 jt</p>
+        <p class="plan__for">Untuk usaha yang butuh terlihat kredibel.</p>
+        <ul>
+          <li>4–6 halaman</li>
+          <li>Galeri foto dan portofolio</li>
+          <li>Formulir kontak</li>
+          <li>Selesai sekitar 14 hari</li>
+        </ul>
+      </article>
+      <article class="plan">
+        <h3>Toko online</h3>
+        <p class="plan__price"><small>mulai</small> Rp 7 jt</p>
+        <p class="plan__for">Untuk jualan produk langsung dari website.</p>
+        <ul>
+          <li>Katalog produk</li>
+          <li>Keranjang dan checkout</li>
+          <li>Pesanan masuk ke WhatsApp atau email</li>
+          <li>Selesai sekitar 21–30 hari</li>
+        </ul>
+      </article>
+    </div>
+    <p class="plans__extra"><strong>Perawatan bulanan Rp 250 rb.</strong> Ganti menu, harga, foto, dan promo kapan pun, tanpa repot.</p>
+  </section>
+
+  <!-- ALUR -->
+  <section class="block" id="alur">
+    <div class="block__head">
+      <h2>Cara kerja</h2>
+      <p>Pembayaran 50% di awal, 50% sebelum website dipasang di domainmu.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Ngobrol</h3><p>Ceritakan usahamu, pelangganmu, dan apa yang mau mereka lakukan di website.</p></li>
+      <li><h3>Arah desain</h3><p>Aku kirim konsep tampilan halaman utama. Kamu bilang mana yang cocok.</p></li>
+      <li><h3>Bangun</h3><p>Website dibuat lengkap dan bisa kamu cek langsung dari HP lewat link pratinjau.</p></li>
+      <li><h3>Revisi</h3><p>Dua putaran perubahan sudah termasuk harga.</p></li>
+      <li><h3>Online</h3><p>Website dipasang di domainmu. Semua akses dan file jadi milikmu.</p></li>
+    </ol>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block block--pink" id="tanya">
+    <div class="block__head"><h2>Tanya jawab</h2></div>
+    <div class="faq">
+      <details>
+        <summary>Domain dan hosting jadi milik siapa?</summary>
+        <p>Milikmu. Domain didaftarkan atas namamu, dan semua akses diserahkan setelah pelunasan.</p>
+      </details>
+      <details>
+        <summary>Aku belum punya foto dan logo. Bisa tetap dibuat?</summary>
+        <p>Bisa. Kita mulai dengan foto dari HP-mu dan logo berbentuk tulisan, lalu diganti kapan saja.</p>
+      </details>
+      <details>
+        <summary>Kalau revisinya lebih dari dua kali?</summary>
+        <p>Perubahan kecil seperti teks dan foto tetap gratis. Perubahan tata letak setelah dua putaran dihitung terpisah dan dikabari harganya dulu.</p>
+      </details>
+      <details>
+        <summary>Bisa ubah isi website sendiri nanti?</summary>
+        <p>Bisa lewat paket perawatan, atau aku ajari cara mengubah teks dan foto sendiri saat serah terima.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA akhir -->
+  <section class="final">
+    <h2>Punya usaha yang belum punya website?</h2>
+    <p>Kirim nama usahamu. Aku balas dengan ide halaman utama, gratis dan tanpa kewajiban.</p>
+    <a class="btn btn--white" data-wa href="#">Chat di WhatsApp</a>
+    <ul class="final__links" data-socials></ul>
+  </section>
+
+  <footer class="foot">
+    <p>© <span data-year></span> <span data-fill="nama">Nama Kamu</span></p>
+    <p><a href="#top">Kembali ke atas</a></p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
